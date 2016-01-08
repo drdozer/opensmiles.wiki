@@ -1,6 +1,7 @@
 ##Release to Nexus
 Follow the steps here:http://www.scala-sbt.org/0.13/docs/Using-Sonatype.html
  - Create the ~/.sbt/0.13/sonatype.sbt
+
 `  credentials += Credentials("Sonatype Nexus Repository Manager",`
                            `"oss.sonatype.org",`
                            `"USER",`
